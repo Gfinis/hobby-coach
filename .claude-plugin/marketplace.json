@@ -1,0 +1,14 @@
+{
+  "name": "hobby-coach-marketplace",
+  "owner": {
+    "name": "Giancarlo"
+  },
+  "description": "Marketplace hosting the hobby-coach skill: hobby gear advice and hobby discovery for Claude.",
+  "plugins": [
+    {
+      "name": "hobby-coach",
+      "source": "./plugins/hobby-coach",
+      "description": "Helps people learning a hobby pick the right gear, and helps people discover genuinely interesting new hobbies."
+    }
+  ]
+}
